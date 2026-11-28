@@ -7,3 +7,4 @@
 - GE-20260617-68c9c5: Set.of().contains(null) throws NullPointerException — unlike HashSet.contains(null) which returns false
 - GE-20260629-b049bb: Java null string concatenation in template produces literal 'null' — latent bug surfaces when dead output path becomes live
 - GE-20260807-9a4872: Jackson @JsonIgnore on record component passes null during deserialization — derived @JsonProperty methods NPE at serialization time
+- GE-20261128-46f302: Jackson readValue on JSON literal "null" returns Java null without throwing — try/catch defensive pattern misses it

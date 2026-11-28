@@ -1691,3 +1691,4 @@
 | GE-20261126-f3f610 | hasAppBean() guard in Quarkus deployment modules misses duplicate SyntheticBeanBuildItem registrations | gotcha | 9/15 |
 | GE-20261126-b989f8 | Adding Quarkus deployment module dependency resurfaces excluded transitive version conflicts | gotcha | 8/15 |
 | GE-20261127-06212a | @UnlessBuildProperty enableIfMissing defaults to false — bean excluded when property absent | gotcha | 11/15 |
+| GE-20261128-46f302 | Jackson readValue on JSON literal "null" returns Java null without throwing — try/catch defensive pattern misses it | gotcha | 12/15 |

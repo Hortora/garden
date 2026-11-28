@@ -1,0 +1,1 @@
+- GE-20261128-46f302: Jackson readValue on JSON literal "null" returns Java null without throwing — try/catch defensive pattern misses it
