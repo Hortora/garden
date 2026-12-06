@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3308
+**Entries merged since last sweep:** 3309
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3273,6 +3273,7 @@
 - GE-20261120-90c2e3 [git commit with a pathspec reports 'nothing added to commit but untracked files present', not 'nothing to commit'](tools/GE-20261120-90c2e3.md)
 - GE-20261120-0b226f [A state file tracked in a repo is copied into every clone, so each clone silently has its own diverging copy](tools/GE-20261120-0b226f.md)
 - GE-20261120-e8581e [A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it](tools/GE-20261120-e8581e.md)
+- GE-20261206-fd1013 [Slot main divergence from feature branch reset — same commit messages, different SHAs](tools/GE-20261206-fd1013.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)
