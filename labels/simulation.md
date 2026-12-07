@@ -7,3 +7,5 @@
 - GE-20261113-ca1b56: SC2 randomizes event processing order per game loop — root cause of mining cycle variance in simulations
 - GE-20261116-1915e7: EMA compensation masking — switching to theoretically correct algorithm regresses accuracy when input noise was absorbed by the previous algorithm
 - GE-20261116-7898c9: Composite simulation constant — a constant absorbing two independent physical effects calibrates for one scenario and breaks in others
+- GE-20261207-afc07a: Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics
+- GE-20261207-c82ebb: Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour

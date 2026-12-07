@@ -850,3 +850,5 @@
 | GE-20261120-e8581e | A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it | technique | 8/15 |
 | GE-20261206-fd1013 | Slot main divergence from feature branch reset — same commit messages, different SHAs | gotcha | 8/15 |
 | GE-20261207-f22251 | YAML library source range extraction via keepSourceTokens + getIn(path, true) | technique | 9/15 |
+| GE-20261207-afc07a | Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics | technique | 10/15 |
+| GE-20261207-c82ebb | Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour | technique | 8/15 |

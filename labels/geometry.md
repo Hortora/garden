@@ -1,1 +1,2 @@
 - GE-20260422-164498: Use scene.traverse() + getWorldPosition() in Playwright to catch off-map geometry without visual inspection
+- GE-20261207-afc07a: Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics

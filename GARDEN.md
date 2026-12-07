@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3311
+**Entries merged since last sweep:** 3313
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3275,6 +3275,8 @@
 - GE-20261120-e8581e [A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it](tools/GE-20261120-e8581e.md)
 - GE-20261206-fd1013 [Slot main divergence from feature branch reset — same commit messages, different SHAs](tools/GE-20261206-fd1013.md)
 - GE-20261207-f22251 [YAML library source range extraction via keepSourceTokens + getIn(path, true)](tools/GE-20261207-f22251.md)
+- GE-20261207-afc07a [Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics](tools/GE-20261207-afc07a.md)
+- GE-20261207-c82ebb [Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour](tools/GE-20261207-c82ebb.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

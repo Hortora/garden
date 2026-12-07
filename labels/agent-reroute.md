@@ -1,0 +1,1 @@
+- GE-20261207-c82ebb: Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour
