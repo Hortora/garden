@@ -1,0 +1,1 @@
+- GE-20261207-f22251: YAML library source range extraction via keepSourceTokens + getIn(path, true)

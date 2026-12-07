@@ -321,3 +321,4 @@
 | GE-20261124-b96bb4 | Avatar _handleSegment stores segment before _resetTurnState clears it — second message lip sync silently fails | gotcha | 10/15 |
 | GE-20261124-530701 | firstChunk flag captured after _turnCuesAttached.add(key) — always false, silently drops gesture and mood cues | gotcha | 9/15 |
 | GE-20261124-96889a | TalkingHead avatarSpeakingEyeContact is a probability weight, not a persistent gaze lock — need explicit lookAtCamera() for direct eye contact | undocumented | 9/15 |
+| GE-20261207-a6ed94 | Vite resolves dynamic import() at transform time — try/catch cannot guard missing optional deps | gotcha | 9/15 |

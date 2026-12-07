@@ -849,3 +849,4 @@
 | GE-20261120-0b226f | A state file tracked in a repo is copied into every clone, so each clone silently has its own diverging copy | gotcha | 9/15 |
 | GE-20261120-e8581e | A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it | technique | 8/15 |
 | GE-20261206-fd1013 | Slot main divergence from feature branch reset — same commit messages, different SHAs | gotcha | 8/15 |
+| GE-20261207-f22251 | YAML library source range extraction via keepSourceTokens + getIn(path, true) | technique | 9/15 |

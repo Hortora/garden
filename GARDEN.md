@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3309
+**Entries merged since last sweep:** 3311
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3274,6 +3274,7 @@
 - GE-20261120-0b226f [A state file tracked in a repo is copied into every clone, so each clone silently has its own diverging copy](tools/GE-20261120-0b226f.md)
 - GE-20261120-e8581e [A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it](tools/GE-20261120-e8581e.md)
 - GE-20261206-fd1013 [Slot main divergence from feature branch reset — same commit messages, different SHAs](tools/GE-20261206-fd1013.md)
+- GE-20261207-f22251 [YAML library source range extraction via keepSourceTokens + getIn(path, true)](tools/GE-20261207-f22251.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)
@@ -3631,6 +3632,7 @@
 - GE-20261124-b96bb4 [Avatar _handleSegment stores segment before _resetTurnState clears it — second message lip sync silently fails](web/GE-20261124-b96bb4.md)
 - GE-20261124-530701 [firstChunk flag captured after _turnCuesAttached.add(key) — always false, silently drops gesture and mood cues](web/GE-20261124-530701.md)
 - GE-20261124-96889a [TalkingHead avatarSpeakingEyeContact is a probability weight, not a persistent gaze lock — need explicit lookAtCamera() for direct eye contact](web/GE-20261124-96889a.md)
+- GE-20261207-a6ed94 [Vite resolves dynamic import() at transform time — try/catch cannot guard missing optional deps](web/GE-20261207-a6ed94.md)
 ### casehub-desiredstate/
 - GE-20260616-02d0a7 [CaseHub platform entities have zero hard creation-time dependencies — all binding is runtime](casehub-desiredstate/GE-20260616-02d0a7.md)
 - GE-20260806-272a90 [Adding a deployment node type to casehub-desiredstate requires 6 components plus 4 ripple updates](casehub-desiredstate/GE-20260806-272a90.md)

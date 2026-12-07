@@ -3,3 +3,4 @@
 - GE-20260912-7742a0: yaml library Document.setIn() with plain JS arrays silently fails isSeq() when creating new top-level keys
 - GE-20260912-3804f6: CST-backed typed facade pattern for visual YAML editors — format-preserving mutations without a semantic model
 - GE-20260914-2fa8b8: yaml library Document.setIn() fails silently when intermediate path segments are not collections
+- GE-20261207-f22251: YAML library source range extraction via keepSourceTokens + getIn(path, true)

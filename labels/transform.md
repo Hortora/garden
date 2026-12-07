@@ -1,0 +1,1 @@
+- GE-20261207-a6ed94: Vite resolves dynamic import() at transform time — try/catch cannot guard missing optional deps
