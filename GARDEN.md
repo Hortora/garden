@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3313
+**Entries merged since last sweep:** 3315
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -2388,6 +2388,7 @@
 - GE-20261126-b989f8 [Adding Quarkus deployment module dependency resurfaces excluded transitive version conflicts](jvm/GE-20261126-b989f8.md)
 - GE-20261127-06212a [@UnlessBuildProperty enableIfMissing defaults to false — bean excluded when property absent](jvm/GE-20261127-06212a.md)
 - GE-20261128-46f302 [Jackson readValue on JSON literal "null" returns Java null without throwing — try/catch defensive pattern misses it](jvm/GE-20261128-46f302.md)
+- GE-20261212-305dc8 [Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest](jvm/GE-20261212-305dc8.md)
 ### scelight/
 - GE-20260412-fec397 [Scelight tracker events: three API traps for player and unit identification](scelight/tracker-events.md)
 - GE-20260420-39b211 [SC2EGSet pre-processed JSON encodes supply/food values as raw integers — not fixed-point ×4096 like Scelight binary](scelight/GE-20260420-39b211.md)
@@ -3277,6 +3278,7 @@
 - GE-20261207-f22251 [YAML library source range extraction via keepSourceTokens + getIn(path, true)](tools/GE-20261207-f22251.md)
 - GE-20261207-afc07a [Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics](tools/GE-20261207-afc07a.md)
 - GE-20261207-c82ebb [Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour](tools/GE-20261207-c82ebb.md)
+- GE-20261212-c3cf7c [SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images](tools/GE-20261212-c3cf7c.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

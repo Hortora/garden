@@ -852,3 +852,4 @@
 | GE-20261207-f22251 | YAML library source range extraction via keepSourceTokens + getIn(path, true) | technique | 9/15 |
 | GE-20261207-afc07a | Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics | technique | 10/15 |
 | GE-20261207-c82ebb | Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour | technique | 8/15 |
+| GE-20261212-c3cf7c | SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images | gotcha | 9/15 |

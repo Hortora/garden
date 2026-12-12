@@ -1,2 +1,3 @@
 - GE-20260505-d71db6: ocraft ImageData.getData() returns byte[] directly — not ByteString
 - GE-20260820-1721bc: MSC dataset sparse feature vector layout is undocumented — directory naming inverts player perspective
+- GE-20261212-c3cf7c: SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images

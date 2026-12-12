@@ -252,3 +252,4 @@
 - GE-20261008-6f1b5e: Maven -Dtest with -am applies test filter to all reactor modules — upstream modules fail
 - GE-20261026-012063: Maven code-generator plugins using filesystem paths race in cross-repo reactors
 - GE-20261126-b989f8: Adding Quarkus deployment module dependency resurfaces excluded transitive version conflicts
+- GE-20261212-305dc8: Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest

@@ -1,1 +1,2 @@
 - GE-20260427-62d3ab: Use @Alternative @Priority(1) inner beans in @QuarkusTest to spy on SPI call sites without Mockito
+- GE-20261212-c3cf7c: SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images

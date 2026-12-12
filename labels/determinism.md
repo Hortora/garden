@@ -1,1 +1,2 @@
 - GE-20261120-a6ca53: git cherry-pick onto the commit's own parent can produce the identical SHA, so no second commit exists
+- GE-20261212-c3cf7c: SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images

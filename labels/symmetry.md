@@ -1,0 +1,1 @@
+- GE-20261212-c3cf7c: SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images
