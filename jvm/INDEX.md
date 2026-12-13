@@ -1693,3 +1693,5 @@
 | GE-20261127-06212a | @UnlessBuildProperty enableIfMissing defaults to false — bean excluded when property absent | gotcha | 11/15 |
 | GE-20261128-46f302 | Jackson readValue on JSON literal "null" returns Java null without throwing — try/catch defensive pattern misses it | gotcha | 12/15 |
 | GE-20261212-305dc8 | Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest | gotcha | 10/15 |
+| GE-20261213-cf062d | Dual-path method design for SPI implementations that need richer output | technique | 11/15 |
+| GE-20261213-5e24dc | Preserve gerunds in regex-based text normalisation; delegate to lemmatiser | technique | 10/15 |

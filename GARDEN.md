@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3315
+**Entries merged since last sweep:** 3317
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -2389,6 +2389,8 @@
 - GE-20261127-06212a [@UnlessBuildProperty enableIfMissing defaults to false — bean excluded when property absent](jvm/GE-20261127-06212a.md)
 - GE-20261128-46f302 [Jackson readValue on JSON literal "null" returns Java null without throwing — try/catch defensive pattern misses it](jvm/GE-20261128-46f302.md)
 - GE-20261212-305dc8 [Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest](jvm/GE-20261212-305dc8.md)
+- GE-20261213-cf062d [Dual-path method design for SPI implementations that need richer output](jvm/GE-20261213-cf062d.md)
+- GE-20261213-5e24dc [Preserve gerunds in regex-based text normalisation; delegate to lemmatiser](jvm/GE-20261213-5e24dc.md)
 ### scelight/
 - GE-20260412-fec397 [Scelight tracker events: three API traps for player and unit identification](scelight/tracker-events.md)
 - GE-20260420-39b211 [SC2EGSet pre-processed JSON encodes supply/food values as raw integers — not fixed-point ×4096 like Scelight binary](scelight/GE-20260420-39b211.md)

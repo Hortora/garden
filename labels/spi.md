@@ -57,3 +57,4 @@
 - GE-20260818-b2abcd: Separate SPI context record types when existing ClassificationContext conflicts
 - GE-20260923-9393de: Java generics invariance breaks covariant SPI extraction — Optional<Entity> is not Optional<Base>
 - GE-20260927-8a2eb6: Blocking SPI interface decouples reactive session manager from framework-neutral execution manager
+- GE-20261213-cf062d: Dual-path method design for SPI implementations that need richer output

@@ -17,3 +17,4 @@
 - GE-20260818-61ed16: Selective CDI interface injection controls decorator interception scope
 - GE-20260826-f95e6b: last_yielded tracking enforces inversion of control in yield-based orchestrators
 - GE-20260602-c4a68a: Dual-constructor aggregator: CDI constructor with ManagedExecutor + package-private test constructor for plain JUnit
+- GE-20261213-cf062d: Dual-path method design for SPI implementations that need richer output

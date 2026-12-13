@@ -1,2 +1,3 @@
 - GE-20261006-0a9fda: WordNet classifies restaurants and shops as noun.artifact, not noun.location
 - GE-20261006-b571d2: Greedy bigram compound term detection via the normalizer itself
+- GE-20261213-5e24dc: Preserve gerunds in regex-based text normalisation; delegate to lemmatiser

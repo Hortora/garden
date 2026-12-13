@@ -16,3 +16,4 @@
 - GE-20260905-586db5: Gallery stripTs() regex silently strips capitalized YAML values inside JavaScript string literals
 - GE-20260921-b6cf8e: IntelliJ MCP ide_replace_text_in_file with DOTALL (?s) regex silently eats across Java method boundaries
 - GE-20261009-56f65c: Gallery stripTs regex strips uppercase JS constants as TypeScript type annotations
+- GE-20261213-5e24dc: Preserve gerunds in regex-based text normalisation; delegate to lemmatiser

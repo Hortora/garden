@@ -1,0 +1,1 @@
+- GE-20261213-5e24dc: Preserve gerunds in regex-based text normalisation; delegate to lemmatiser
