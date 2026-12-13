@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3317
+**Entries merged since last sweep:** 3322
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3281,6 +3281,11 @@
 - GE-20261207-afc07a [Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics](tools/GE-20261207-afc07a.md)
 - GE-20261207-c82ebb [Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour](tools/GE-20261207-c82ebb.md)
 - GE-20261212-c3cf7c [SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images](tools/GE-20261212-c3cf7c.md)
+- GE-20261213-50cf32 ['commit' as column name fails silently in libSQL pipeline — CREATE TABLE succeeds at HTTP level, writes nothing](tools/GE-20261213-50cf32.md)
+- GE-20261213-29c18b [Direct fetch() between same-account Cloudflare Workers returns error 1042 — must use Service Bindings](tools/GE-20261213-29c18b.md)
+- GE-20261213-648c6a [Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only](tools/GE-20261213-648c6a.md)
+- GE-20261213-ce2087 [Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker](tools/GE-20261213-ce2087.md)
+- GE-20261213-753951 [wrangler v4 kv key get --remote outputs empty content for existing keys](tools/GE-20261213-753951.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

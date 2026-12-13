@@ -1,0 +1,1 @@
+- GE-20261213-648c6a: Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only

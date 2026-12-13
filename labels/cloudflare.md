@@ -1,0 +1,4 @@
+- GE-20261213-29c18b: Direct fetch() between same-account Cloudflare Workers returns error 1042 — must use Service Bindings
+- GE-20261213-648c6a: Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only
+- GE-20261213-ce2087: Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker
+- GE-20261213-753951: wrangler v4 kv key get --remote outputs empty content for existing keys

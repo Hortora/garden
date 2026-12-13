@@ -1,0 +1,1 @@
+- GE-20261213-29c18b: Direct fetch() between same-account Cloudflare Workers returns error 1042 — must use Service Bindings

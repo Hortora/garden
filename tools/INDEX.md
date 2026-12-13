@@ -853,3 +853,8 @@
 | GE-20261207-afc07a | Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics | technique | 10/15 |
 | GE-20261207-c82ebb | Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour | technique | 8/15 |
 | GE-20261212-c3cf7c | SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images | gotcha | 9/15 |
+| GE-20261213-50cf32 | 'commit' as column name fails silently in libSQL pipeline — CREATE TABLE succeeds at HTTP level, writes nothing | gotcha | 13/15 |
+| GE-20261213-29c18b | Direct fetch() between same-account Cloudflare Workers returns error 1042 — must use Service Bindings | gotcha | 12/15 |
+| GE-20261213-648c6a | Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only | undocumented | 10/15 |
+| GE-20261213-ce2087 | Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker | gotcha | 10/15 |
+| GE-20261213-753951 | wrangler v4 kv key get --remote outputs empty content for existing keys | gotcha | 8/15 |

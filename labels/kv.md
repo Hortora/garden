@@ -1,0 +1,1 @@
+- GE-20261213-753951: wrangler v4 kv key get --remote outputs empty content for existing keys

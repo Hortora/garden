@@ -1,0 +1,2 @@
+- GE-20261213-29c18b: Direct fetch() between same-account Cloudflare Workers returns error 1042 — must use Service Bindings
+- GE-20261213-648c6a: Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only

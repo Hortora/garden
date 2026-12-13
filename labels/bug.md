@@ -1,1 +1,2 @@
 - GE-20260809-fd314e: restoreFromUrl hides shared slot — hides all panels, not just the closed one
+- GE-20261213-753951: wrangler v4 kv key get --remote outputs empty content for existing keys

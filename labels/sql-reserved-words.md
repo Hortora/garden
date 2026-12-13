@@ -1,0 +1,1 @@
+- GE-20261213-50cf32: 'commit' as column name fails silently in libSQL pipeline — CREATE TABLE succeeds at HTTP level, writes nothing

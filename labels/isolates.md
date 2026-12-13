@@ -1,0 +1,1 @@
+- GE-20261213-ce2087: Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker
