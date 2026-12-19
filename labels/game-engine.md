@@ -1,0 +1,1 @@
+- GE-20261219-aded74: Physics emulation: snap-to-target on final movement step masks arrival overshoot

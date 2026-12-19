@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3322
+**Entries merged since last sweep:** 3323
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3286,6 +3286,7 @@
 - GE-20261213-648c6a [Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only](tools/GE-20261213-648c6a.md)
 - GE-20261213-ce2087 [Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker](tools/GE-20261213-ce2087.md)
 - GE-20261213-753951 [wrangler v4 kv key get --remote outputs empty content for existing keys](tools/GE-20261213-753951.md)
+- GE-20261219-aded74 [Physics emulation: snap-to-target on final movement step masks arrival overshoot](tools/GE-20261219-aded74.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

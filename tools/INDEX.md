@@ -858,3 +858,4 @@
 | GE-20261213-648c6a | Cloudflare Service Binding: env.BINDING.fetch() ignores the URL hostname — routing by binding name only | undocumented | 10/15 |
 | GE-20261213-ce2087 | Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker | gotcha | 10/15 |
 | GE-20261213-753951 | wrangler v4 kv key get --remote outputs empty content for existing keys | gotcha | 8/15 |
+| GE-20261219-aded74 | Physics emulation: snap-to-target on final movement step masks arrival overshoot | gotcha | 10/15 |
