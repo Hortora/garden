@@ -1,0 +1,1 @@
+- GE-20261222-5d16dc: Fixed-point double truncation: mul(A, mul(B, C)) silently loses precision vs single-step computation

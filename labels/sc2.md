@@ -33,3 +33,4 @@
 - GE-20260927-57b782: SC2 record_replay restores tracker events in stripped Blizzard API replays — requires Docker + Linux headless + PySC2
 - GE-20260929-fc46af: Scelight SelectionUnitLinkTracker gives stale Larva counts — ceil(larvaCount/3) under-estimates Hatchery count by ~40%
 - GE-20261113-ca1b56: SC2 randomizes event processing order per game loop — root cause of mining cycle variance in simulations
+- GE-20261222-5d16dc: Fixed-point double truncation: mul(A, mul(B, C)) silently loses precision vs single-step computation

@@ -1,1 +1,2 @@
 - GE-20260415-0761e9: Floating-point boundary check with == speed is fragile — use a smaller arrival threshold
+- GE-20261222-2a22e6: Axis-aligned recordings isolate speed model from direction decomposition in physics emulators

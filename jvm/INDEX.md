@@ -1695,3 +1695,4 @@
 | GE-20261212-305dc8 | Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest | gotcha | 10/15 |
 | GE-20261213-cf062d | Dual-path method design for SPI implementations that need richer output | technique | 11/15 |
 | GE-20261213-5e24dc | Preserve gerunds in regex-based text normalisation; delegate to lemmatiser | technique | 10/15 |
+| GE-20261222-5d16dc | Fixed-point double truncation: mul(A, mul(B, C)) silently loses precision vs single-step computation | gotcha | 11/15 |

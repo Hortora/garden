@@ -4,3 +4,4 @@
 - GE-20261113-ad6e9e: Array-index tracking produces phantom transitions when observation arrays are reordered between samples
 - GE-20261116-7898c9: Composite simulation constant — a constant absorbing two independent physical effects calibrates for one scenario and breaks in others
 - GE-20261207-afc07a: Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics
+- GE-20261222-2a22e6: Axis-aligned recordings isolate speed model from direction decomposition in physics emulators

@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3323
+**Entries merged since last sweep:** 3325
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -2391,6 +2391,7 @@
 - GE-20261212-305dc8 [Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest](jvm/GE-20261212-305dc8.md)
 - GE-20261213-cf062d [Dual-path method design for SPI implementations that need richer output](jvm/GE-20261213-cf062d.md)
 - GE-20261213-5e24dc [Preserve gerunds in regex-based text normalisation; delegate to lemmatiser](jvm/GE-20261213-5e24dc.md)
+- GE-20261222-5d16dc [Fixed-point double truncation: mul(A, mul(B, C)) silently loses precision vs single-step computation](jvm/GE-20261222-5d16dc.md)
 ### scelight/
 - GE-20260412-fec397 [Scelight tracker events: three API traps for player and unit identification](scelight/tracker-events.md)
 - GE-20260420-39b211 [SC2EGSet pre-processed JSON encodes supply/food values as raw integers — not fixed-point ×4096 like Scelight binary](scelight/GE-20260420-39b211.md)
@@ -3287,6 +3288,7 @@
 - GE-20261213-ce2087 [Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker](tools/GE-20261213-ce2087.md)
 - GE-20261213-753951 [wrangler v4 kv key get --remote outputs empty content for existing keys](tools/GE-20261213-753951.md)
 - GE-20261219-aded74 [Physics emulation: snap-to-target on final movement step masks arrival overshoot](tools/GE-20261219-aded74.md)
+- GE-20261222-2a22e6 [Axis-aligned recordings isolate speed model from direction decomposition in physics emulators](tools/GE-20261222-2a22e6.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

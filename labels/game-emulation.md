@@ -1,0 +1,1 @@
+- GE-20261222-2a22e6: Axis-aligned recordings isolate speed model from direction decomposition in physics emulators

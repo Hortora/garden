@@ -1,2 +1,3 @@
 - GE-20260420-39b211: SC2EGSet pre-processed JSON encodes supply/food values as raw integers — not fixed-point ×4096 like Scelight binary
 - GE-20261219-aded74: Physics emulation: snap-to-target on final movement step masks arrival overshoot
+- GE-20261222-5d16dc: Fixed-point double truncation: mul(A, mul(B, C)) silently loses precision vs single-step computation
