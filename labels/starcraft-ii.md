@@ -1,0 +1,3 @@
+- GE-20261224-5a2d23: SC2 unit steps are exactly reproducible: one integer normalise with a bit-serial multiply, no angles
+- GE-20261224-092d43: SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths
+- GE-20261224-b15278: SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge

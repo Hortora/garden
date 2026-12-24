@@ -10,3 +10,6 @@
 - GE-20261207-afc07a: Per-loop trace comparison reveals geometric errors hidden by matching aggregate statistics
 - GE-20261207-c82ebb: Timing-aware agent reroute: estimate arrival vs resource availability before committing to detour
 - GE-20261212-c3cf7c: SC2 API recordings: start base varies between launches and the two bases are not behavioural mirror images
+- GE-20261224-5a2d23: SC2 unit steps are exactly reproducible: one integer normalise with a bit-serial multiply, no angles
+- GE-20261224-b15278: SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge
+- GE-20261224-f1b98e: Find the rule inside a closed engine: restart the model from the recorded state on every step

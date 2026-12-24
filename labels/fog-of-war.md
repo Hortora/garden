@@ -1,3 +1,4 @@
 - GE-20260423-d40b93: Playwright scene-object count passes when units are fogged — visual invisibility is not tested
 - GE-20260911-fe606c: Sticky-until-contradicted: retract cached state only when the location is re-observed without the entity
 - GE-20260923-3afc13: Binary fog-of-war masking for spatial ML features — continuous scaling produces nonsensical positions
+- GE-20261224-092d43: SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths

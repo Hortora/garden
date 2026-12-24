@@ -2,3 +2,5 @@
 - GE-20260601-ad3154: Parse JVM class bytecode constant pool with Python to extract string constants from a JAR without source
 - GE-20260820-1721bc: MSC dataset sparse feature vector layout is undocumented — directory naming inverts player perspective
 - GE-20261116-3381a1: Modular residue fingerprinting — identifying sliding window sizes and algorithm type from quantised output
+- GE-20261224-5a2d23: SC2 unit steps are exactly reproducible: one integer normalise with a bit-serial multiply, no angles
+- GE-20261224-f1b98e: Find the rule inside a closed engine: restart the model from the recorded state on every step

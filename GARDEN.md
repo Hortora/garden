@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3325
+**Entries merged since last sweep:** 3329
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3289,6 +3289,10 @@
 - GE-20261213-753951 [wrangler v4 kv key get --remote outputs empty content for existing keys](tools/GE-20261213-753951.md)
 - GE-20261219-aded74 [Physics emulation: snap-to-target on final movement step masks arrival overshoot](tools/GE-20261219-aded74.md)
 - GE-20261222-2a22e6 [Axis-aligned recordings isolate speed model from direction decomposition in physics emulators](tools/GE-20261222-2a22e6.md)
+- GE-20261224-5a2d23 [SC2 unit steps are exactly reproducible: one integer normalise with a bit-serial multiply, no angles](tools/GE-20261224-5a2d23.md)
+- GE-20261224-092d43 [SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths](tools/GE-20261224-092d43.md)
+- GE-20261224-b15278 [SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge](tools/GE-20261224-b15278.md)
+- GE-20261224-f1b98e [Find the rule inside a closed engine: restart the model from the recorded state on every step](tools/GE-20261224-f1b98e.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

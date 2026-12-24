@@ -20,3 +20,4 @@
 - GE-20260810-ea14ce: Quarkus CDI Instance<T>.isResolvable() returns false when multiple @QuarkusTest inner classes implement same SPI
 - GE-20260905-685393: Module-level registration guard boolean survives clearRegistry() across vitest tests
 - GE-20261120-b317e9: An environment dict built at module import bypasses per-test monkeypatch.setenv, so subprocess tests hit real resources
+- GE-20261224-092d43: SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths

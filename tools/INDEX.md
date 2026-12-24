@@ -860,3 +860,7 @@
 | GE-20261213-753951 | wrangler v4 kv key get --remote outputs empty content for existing keys | gotcha | 8/15 |
 | GE-20261219-aded74 | Physics emulation: snap-to-target on final movement step masks arrival overshoot | gotcha | 10/15 |
 | GE-20261222-2a22e6 | Axis-aligned recordings isolate speed model from direction decomposition in physics emulators | technique | 9/15 |
+| GE-20261224-5a2d23 | SC2 unit steps are exactly reproducible: one integer normalise with a bit-serial multiply, no angles | undocumented | 14/15 |
+| GE-20261224-092d43 | SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths | gotcha | 12/15 |
+| GE-20261224-b15278 | SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge | undocumented | 12/15 |
+| GE-20261224-f1b98e | Find the rule inside a closed engine: restart the model from the recorded state on every step | technique | 11/15 |

@@ -27,3 +27,4 @@
 - GE-20260817-a19495: QuarkusUnitTest.assertException() as build step diagnostic — verify steps run by deliberate exception
 - GE-20261008-3108aa: @DefaultBean overridden by downstream @ApplicationScoped — completely silent, no error, wrong implementation runs indefinitely
 - GE-20261008-cc66d7: JUL loggers created before JBoss LogManager installation silently lose messages in Quarkus
+- GE-20261224-f1b98e: Find the rule inside a closed engine: restart the model from the recorded state on every step
