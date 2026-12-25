@@ -5,3 +5,5 @@
 - GE-20260810-1bd017: Maven reactor module gap causes invisible CI failure — local builds pass, CI gets stale SNAPSHOT
 - GE-20260814-c351f2: Quarkus reactor rejects two packaging:quarkus modules — Quinoa must live in the app module
 - GE-20261026-012063: Maven code-generator plugins using filesystem paths race in cross-repo reactors
+- GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution
+- GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs

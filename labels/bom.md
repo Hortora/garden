@@ -6,3 +6,4 @@
 - GE-20260707-50052f: Quarkiverse extension version mismatch causes misleading NoClassDefFoundError during Quarkus augmentation
 - GE-20260721-076719: casehub-platform-view missing from casehub-parent BOM — transitive resolution fails in consuming projects
 - GE-20260918-73e964: Maven BOM-within-BOM: explicit dependency overrides in a parent BOM don't propagate when the parent is itself imported
+- GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution

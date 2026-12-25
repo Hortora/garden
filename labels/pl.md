@@ -1,0 +1,1 @@
+- GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs

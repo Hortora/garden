@@ -1,0 +1,1 @@
+- GE-20261225-155abf: Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects

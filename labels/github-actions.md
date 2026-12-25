@@ -32,3 +32,5 @@
 - GE-20260620-29841a: GitHub Actions setup-java server-password is an env var name — every Maven step needs GITHUB_TOKEN
 - GE-20260729-5c56d9: Yarn 4 enforces immutable installs in CI even without --immutable flag
 - GE-20260809-903561: GitHub Release 'latest' tag overwrite race — concurrent workflow runs mix artifacts from different builds
+- GE-20261225-0096c3: GitHub Actions env: block treats ~ as literal character, not home directory
+- GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs

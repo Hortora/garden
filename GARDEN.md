@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3329
+**Entries merged since last sweep:** 3334
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3293,6 +3293,11 @@
 - GE-20261224-092d43 [SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths](tools/GE-20261224-092d43.md)
 - GE-20261224-b15278 [SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge](tools/GE-20261224-b15278.md)
 - GE-20261224-f1b98e [Find the rule inside a closed engine: restart the model from the recorded state on every step](tools/GE-20261224-f1b98e.md)
+- GE-20261225-d14fdd [Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution](tools/GE-20261225-d14fdd.md)
+- GE-20261225-0096c3 [GitHub Actions env: block treats ~ as literal character, not home directory](tools/GE-20261225-0096c3.md)
+- GE-20261225-fc181a [Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable](tools/GE-20261225-fc181a.md)
+- GE-20261225-0d9870 [Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs](tools/GE-20261225-0d9870.md)
+- GE-20261225-155abf [Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects](tools/GE-20261225-155abf.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

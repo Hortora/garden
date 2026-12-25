@@ -253,3 +253,7 @@
 - GE-20261026-012063: Maven code-generator plugins using filesystem paths race in cross-repo reactors
 - GE-20261126-b989f8: Adding Quarkus deployment module dependency resurfaces excluded transitive version conflicts
 - GE-20261212-305dc8: Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest
+- GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution
+- GE-20261225-fc181a: Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable
+- GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs
+- GE-20261225-155abf: Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects

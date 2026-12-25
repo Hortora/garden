@@ -44,3 +44,7 @@
 - GE-20260810-1bd017: Maven reactor module gap causes invisible CI failure — local builds pass, CI gets stale SNAPSHOT
 - GE-20260810-9ba5de: Conditional vite aliases with fs.existsSync() for multi-environment compatibility
 - GE-20260818-87ba6b: ARIA source-grep validation gives false positives for shadow DOM internal ARIA — host element has no ARIA attributes
+- GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution
+- GE-20261225-fc181a: Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable
+- GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs
+- GE-20261225-155abf: Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects

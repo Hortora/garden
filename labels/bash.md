@@ -21,3 +21,4 @@
 - GE-20260525-c0b5a4: Write bulk git operations to /tmp/script.py to avoid shell permission-prompt triggers in Claude Code
 - GE-20260526-254c2c: Bash for loops with git commands inside eval fail with 'command not found: git'
 - GE-20260802-d370aa: Bash dirname resolves to symlink container, not target — use os.path.realpath for PYTHONPATH through symlinks
+- GE-20261225-fc181a: Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable

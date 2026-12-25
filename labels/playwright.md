@@ -31,3 +31,4 @@
 - GE-20260809-14d2f9: Playwright visual TDD — getBoundingClientRect assertions for layout verification
 - GE-20260904-91703b: Playwright setViewportSize forces DPR to 1 on Retina — native select popups appear at wrong coordinates
 - GE-20260904-2b86f0: Playwright CDP context.newPage() escapes cached DPR override that clearDeviceMetricsOverride cannot
+- GE-20261225-0096c3: GitHub Actions env: block treats ~ as literal character, not home directory

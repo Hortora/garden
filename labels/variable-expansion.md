@@ -1,2 +1,3 @@
 - GE-20260422-273e02: zsh variable-as-command shorthand fails when the command string contains arguments
 - GE-20260422-2afcb2: Quoted heredoc delimiter prevents variable expansion in bash installer embedded scripts
+- GE-20261225-fc181a: Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable

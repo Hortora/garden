@@ -1,1 +1,2 @@
 - GE-20260422-b45302: Wrapper script eliminates shell expansion prompts in Claude Code agents without disabling security
+- GE-20261225-0096c3: GitHub Actions env: block treats ~ as literal character, not home directory

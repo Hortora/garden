@@ -1,1 +1,2 @@
 - GE-20260929-d783cc: Kahn's algorithm BFS levels are natural concurrent execution layers — stop discarding them
+- GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs

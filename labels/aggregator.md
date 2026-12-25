@@ -1,1 +1,2 @@
 - GE-20260501-743ff4: Maven aggregator -pl flag selects only the top-level module — does not recurse into its submodules
+- GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution

@@ -82,3 +82,4 @@
 - GE-20260922-0ef292: Slot-local .m2 cache shadows global Maven repository — SNAPSHOT plugins resolve stale artifacts silently
 - GE-20261001-28a02a: Maven silently drops all transitive dependencies when installed POM has unresolved version properties
 - GE-20261011-304c98: Orchestrator ctx.progress is a startup snapshot — within-loop dependency checks see stale state
+- GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution

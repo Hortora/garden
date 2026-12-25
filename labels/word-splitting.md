@@ -1,0 +1,1 @@
+- GE-20261225-fc181a: Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable

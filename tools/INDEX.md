@@ -864,3 +864,8 @@
 | GE-20261224-092d43 | SC2 debug kill leaves the opponent alive: the API only lists units in sight, and the hidden base later changes your own units' paths | gotcha | 12/15 |
 | GE-20261224-b15278 | SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge | undocumented | 12/15 |
 | GE-20261224-f1b98e | Find the rule inside a closed engine: restart the model from the recorded state on every step | technique | 11/15 |
+| GE-20261225-d14fdd | Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution | gotcha | 13/15 |
+| GE-20261225-0096c3 | GitHub Actions env: block treats ~ as literal character, not home directory | gotcha | 11/15 |
+| GE-20261225-fc181a | Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable | gotcha | 10/15 |
+| GE-20261225-0d9870 | Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs | technique | 12/15 |
+| GE-20261225-155abf | Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects | technique | 10/15 |
