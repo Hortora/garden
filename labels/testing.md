@@ -468,3 +468,4 @@
 - GE-20261120-a6ca53: git cherry-pick onto the commit's own parent can produce the identical SHA, so no second commit exists
 - GE-20261120-e8581e: A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it
 - GE-20261229-2539dc: Move a production constant by its smallest step to find tests that carry their own copy of it
+- GE-20261229-237a66: Pin what a data reader leaves out, with a reason for each case, not only the score

@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3336
+**Entries merged since last sweep:** 3337
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3300,6 +3300,7 @@
 - GE-20261225-155abf [Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects](tools/GE-20261225-155abf.md)
 - GE-20261229-5a6de3 [git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed](tools/GE-20261229-5a6de3.md)
 - GE-20261229-2539dc [Move a production constant by its smallest step to find tests that carry their own copy of it](tools/GE-20261229-2539dc.md)
+- GE-20261229-237a66 [Pin what a data reader leaves out, with a reason for each case, not only the score](tools/GE-20261229-237a66.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)
