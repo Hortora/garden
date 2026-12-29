@@ -1,1 +1,2 @@
 - GE-20260825-2cc3e8: Orchestrator stubs pass sequence tests — tests verify action order but not script invocations
+- GE-20261229-2539dc: Move a production constant by its smallest step to find tests that carry their own copy of it

@@ -1,1 +1,2 @@
 - GE-20261120-e8581e: A test that hands the code the right input passes with the rule deleted: break the rule on purpose before trusting it
+- GE-20261229-2539dc: Move a production constant by its smallest step to find tests that carry their own copy of it

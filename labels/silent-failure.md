@@ -184,3 +184,4 @@
 - GE-20261212-305dc8: Surefire <groups> in a Maven profile silently skips an untagged test named with -Dtest
 - GE-20261213-50cf32: 'commit' as column name fails silently in libSQL pipeline — CREATE TABLE succeeds at HTTP level, writes nothing
 - GE-20261213-ce2087: Module-level tablesCreated flag + silent libSQL CREATE TABLE failure = permanent data loss in Cloudflare Worker
+- GE-20261229-5a6de3: git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed

@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3334
+**Entries merged since last sweep:** 3336
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3298,6 +3298,8 @@
 - GE-20261225-fc181a [Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable](tools/GE-20261225-fc181a.md)
 - GE-20261225-0d9870 [Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs](tools/GE-20261225-0d9870.md)
 - GE-20261225-155abf [Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects](tools/GE-20261225-155abf.md)
+- GE-20261229-5a6de3 [git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed](tools/GE-20261229-5a6de3.md)
+- GE-20261229-2539dc [Move a production constant by its smallest step to find tests that carry their own copy of it](tools/GE-20261229-2539dc.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)

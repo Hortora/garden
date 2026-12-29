@@ -13,3 +13,4 @@
 - GE-20261224-5a2d23: SC2 unit steps are exactly reproducible: one integer normalise with a bit-serial multiply, no angles
 - GE-20261224-b15278: SC2 ground paths: triangles between the plain footprint corners, corner points 0.3125 tiles along the mesh edge
 - GE-20261224-f1b98e: Find the rule inside a closed engine: restart the model from the recorded state on every step
+- GE-20261229-2539dc: Move a production constant by its smallest step to find tests that carry their own copy of it

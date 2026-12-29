@@ -6,3 +6,4 @@
 - GE-20260809-96d41c: .gitignore trailing-slash patterns silently skip symlinks
 - GE-20260810-a60036: Gitignore trailing-slash patterns don't match symlinks to directories
 - GE-20260806-f1e2c9: git clone --shared silently drops gitignored directories — breaks build deps and symlink automation
+- GE-20261229-5a6de3: git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed

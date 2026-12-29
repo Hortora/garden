@@ -1,2 +1,3 @@
 - GE-20260505-9cf5c8: git mv fails 'not under version control' for files copied but never git-added
 - GE-20260513-176ca1: git mv fails with 'No such file or directory' when target directory doesn't exist — partially stages the deletion, data loss on follow-up git rm
+- GE-20261229-5a6de3: git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed

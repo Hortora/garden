@@ -1,2 +1,3 @@
 - GE-20260429-f17b24: Recency decay tests silently pass wrong assertion when attestation.occurredAt is null
 - GE-20260623-aeda6f: CRLF test fixture files silently normalized by git — tests pass without the fix
+- GE-20261229-2539dc: Move a production constant by its smallest step to find tests that carry their own copy of it

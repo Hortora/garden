@@ -869,3 +869,5 @@
 | GE-20261225-fc181a | Bash word-splitting breaks VAR='value with spaces' prefix stored in a variable | gotcha | 10/15 |
 | GE-20261225-0d9870 | Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs | technique | 12/15 |
 | GE-20261225-155abf | Separate Maven warm-cache exclude group from artifact collection sweep path for multi-group projects | technique | 10/15 |
+| GE-20261229-5a6de3 | git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed | gotcha | 11/15 |
+| GE-20261229-2539dc | Move a production constant by its smallest step to find tests that carry their own copy of it | technique | 9/15 |
