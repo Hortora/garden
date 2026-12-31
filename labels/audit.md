@@ -15,3 +15,4 @@
 - GE-20260814-2bd7f4: Deferred audit bridge for side-effect-free SPIs via ApplicationScoped pending store
 - GE-20260821-ebba3b: work-end can stamp a branch closed and close a GitHub issue without merging code to main
 - GE-20260821-e9c59e: Query hortora worklog.db to audit slot lifecycle state — more reliable than branch stamps or issue state
+- GE-20260721-8e75bc: Merge-base content audit — line-level verification that branch changes landed on main

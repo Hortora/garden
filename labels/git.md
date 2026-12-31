@@ -206,3 +206,5 @@
 - GE-20261120-0b226f: A state file tracked in a repo is copied into every clone, so each clone silently has its own diverging copy
 - GE-20261206-fd1013: Slot main divergence from feature branch reset — same commit messages, different SHAs
 - GE-20261229-5a6de3: git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed
+- GE-20260721-8e75bc: Merge-base content audit — line-level verification that branch changes landed on main
+- GE-20260721-94263a: Squash-merge rewrites the SHA that branch-closed stamps point to

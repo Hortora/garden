@@ -872,3 +872,5 @@
 | GE-20261229-5a6de3 | git mv of a tracked file that an ignore rule matches: a new file at the old path is silently never committed | gotcha | 11/15 |
 | GE-20261229-2539dc | Move a production constant by its smallest step to find tests that carry their own copy of it | technique | 9/15 |
 | GE-20261229-237a66 | Pin what a data reader leaves out, with a reason for each case, not only the score | technique | 10/15 |
+| GE-20260721-8e75bc | Merge-base content audit — line-level verification that branch changes landed on main | technique | 10/15 |
+| GE-20260721-94263a | Squash-merge rewrites the SHA that branch-closed stamps point to | gotcha | 11/15 |
