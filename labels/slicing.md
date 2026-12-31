@@ -1,2 +1,3 @@
 - GE-20261225-d14fdd: Maven aggregator XML outside main reactor breaks SNAPSHOT BOM resolution
 - GE-20261225-0d9870: Use main reactor pom.xml -pl for CI module slicing, not aggregator XMLs
+- GE-20261231-0011db: Overunity custom build-cmd silently drops slice filter flags — all slices build everything

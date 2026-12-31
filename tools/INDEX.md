@@ -874,3 +874,4 @@
 | GE-20261229-237a66 | Pin what a data reader leaves out, with a reason for each case, not only the score | technique | 10/15 |
 | GE-20260721-8e75bc | Merge-base content audit — line-level verification that branch changes landed on main | technique | 10/15 |
 | GE-20260721-94263a | Squash-merge rewrites the SHA that branch-closed stamps point to | gotcha | 11/15 |
+| GE-20261231-0011db | Overunity custom build-cmd silently drops slice filter flags — all slices build everything | gotcha | 13/15 |
