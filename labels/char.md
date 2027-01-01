@@ -1,0 +1,1 @@
+- GE-20270101-77bca4: java.lang.reflect.Array.set() rejects Integer for boolean[] and char[] despite JVM int representation

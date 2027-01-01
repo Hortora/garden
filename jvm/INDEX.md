@@ -1696,3 +1696,5 @@
 | GE-20261213-cf062d | Dual-path method design for SPI implementations that need richer output | technique | 11/15 |
 | GE-20261213-5e24dc | Preserve gerunds in regex-based text normalisation; delegate to lemmatiser | technique | 10/15 |
 | GE-20261222-5d16dc | Fixed-point double truncation: mul(A, mul(B, C)) silently loses precision vs single-step computation | gotcha | 11/15 |
+| GE-20270101-d2d9fa | MethodHandle.unreflect() on varargs methods returns VarArgs collector that double-wraps pre-constructed argument arrays | gotcha | 11/15 |
+| GE-20270101-77bca4 | java.lang.reflect.Array.set() rejects Integer for boolean[] and char[] despite JVM int representation | gotcha | 9/15 |

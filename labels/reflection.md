@@ -17,3 +17,4 @@
 - GE-20260814-93a3f3: CDI.current().select() returns proxy — Method.invoke() fires interceptors correctly
 - GE-20260818-c2f072: Testing MCP domain dispatch without CDI — annotation scanning and reflective invocation
 - GE-20260824-2eb1d7: victools/jsonschema-generator custom module patterns for type replacement and post-processing
+- GE-20270101-77bca4: java.lang.reflect.Array.set() rejects Integer for boolean[] and char[] despite JVM int representation

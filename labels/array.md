@@ -1,1 +1,2 @@
 - GE-20260613-899303: JSONata v2 auto-unwraps single-element array results into flat values
+- GE-20270101-77bca4: java.lang.reflect.Array.set() rejects Integer for boolean[] and char[] despite JVM int representation

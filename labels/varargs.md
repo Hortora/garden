@@ -1,0 +1,1 @@
+- GE-20270101-d2d9fa: MethodHandle.unreflect() on varargs methods returns VarArgs collector that double-wraps pre-constructed argument arrays

@@ -2,3 +2,4 @@
 - GE-20260521-aba9c9: assertNotNull on a primitive boolean return silently passes — autoboxing defeats the null check
 - GE-20260602-2cff5e: Jackson cannot set absent YAML key into primitive boolean record field — MismatchedInputException misdirects to field type
 - GE-20260928-1e3a2e: Jackson YAML: widening Map<String,String> to Map<String,Object> silently coerces boolean-like words
+- GE-20270101-77bca4: java.lang.reflect.Array.set() rejects Integer for boolean[] and char[] despite JVM int representation
