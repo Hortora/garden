@@ -1,0 +1,1 @@
+- GE-20270102-842221: macOS Spotlight finds no apps for weeks and mdutil says 'Index is read-only' — no reboot or rebuild needed

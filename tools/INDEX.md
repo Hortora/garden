@@ -875,3 +875,4 @@
 | GE-20260721-8e75bc | Merge-base content audit — line-level verification that branch changes landed on main | technique | 10/15 |
 | GE-20260721-94263a | Squash-merge rewrites the SHA that branch-closed stamps point to | gotcha | 11/15 |
 | GE-20261231-0011db | Overunity custom build-cmd silently drops slice filter flags — all slices build everything | gotcha | 13/15 |
+| GE-20270102-842221 | macOS Spotlight finds no apps for weeks and mdutil says 'Index is read-only' — no reboot or rebuild needed | gotcha | 10/15 |

@@ -1,6 +1,6 @@
 **Last legacy ID:** GE-0180
 **Last full DEDUPE sweep:** 2026-05-03
-**Entries merged since last sweep:** 3342
+**Entries merged since last sweep:** 3343
 **Drift threshold:** 10
 **Last staleness review:** 2026-04-14
 
@@ -3306,6 +3306,7 @@
 - GE-20260721-8e75bc [Merge-base content audit — line-level verification that branch changes landed on main](tools/GE-20260721-8e75bc.md)
 - GE-20260721-94263a [Squash-merge rewrites the SHA that branch-closed stamps point to](tools/GE-20260721-94263a.md)
 - GE-20261231-0011db [Overunity custom build-cmd silently drops slice filter flags — all slices build everything](tools/GE-20261231-0011db.md)
+- GE-20270102-842221 [macOS Spotlight finds no apps for weeks and mdutil says 'Index is read-only' — no reboot or rebuild needed](tools/GE-20270102-842221.md)
 ### /
 - GE-20260519-a8682e [](/GE-20260519-a8682e.md)
 - GE-20260508-ecef8e [](/GE-20260508-ecef8e.md)
